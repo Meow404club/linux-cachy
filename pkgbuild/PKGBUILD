@@ -3,7 +3,7 @@
 # tree (BORE + lru_cast merged as commits, no patch files).
 
 pkgbase=linux-brokestar
-pkgver=7.3.6
+pkgver=7.3.8
 pkgrel=1
 _srcname=linux-cachy
 _branch=mykernel
